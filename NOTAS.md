@@ -19,7 +19,7 @@ Resumen de cada ejercicio: qué pedía, qué hace el código, qué concepto prac
 
 **Qué practiqué.** Aislar una dependencia con un stub y restaurarlo en `afterEach` para que un test no afecte a otro.
 
-**Lo que aprendí.** La primera entrega reasignaba `fetchMultiplier` de forma global, y eso es una mala práctica. En la versión mejorada el multiplicador entra como parámetro, y las funciones se exportan para poder probarlas.
+**Lo que aprendí.** El Ticher señaló que reasignar `fetchMultiplier` de forma global es una mala práctica y que las funciones no estaban exportadas. En la versión mejorada el multiplicador entra como parámetro, y las funciones se exportan para poder probarlas.
 
 ## 02 · Testing funcional de un flujo completo (96 %)
 
