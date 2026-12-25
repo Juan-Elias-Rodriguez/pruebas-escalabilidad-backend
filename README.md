@@ -2,9 +2,10 @@
 
 Workshop de Coderhouse completado en **2026**. Este repositorio reúne el certificado y los tres ejercicios del curso sobre testing de APIs en Node.js con **Mocha, Chai, SuperTest y Sinon**.
 
-Cada ejercicio tiene dos versiones:
+Cada ejercicio tiene una versión original y una `mejorado/`:
 
-- `entregado/`: exactamente lo que presenté en la plataforma.
+- `entregado/` (ejercicios 02 y 03): lo que presenté en la plataforma.
+- `primera-version/` (ejercicio 01): la primera versión que preparé, de solo lectura por entrada estándar. La devolución del 79 % se refiere a la entrega de este ejercicio.
 - `mejorado/`: la misma solución corregida según la devolución del Ticher. Se hizo después de la entrega, no cambia la nota.
 
 ## Contenido
@@ -61,7 +62,7 @@ Después de cada prueba restauré el código original.
 
 ## Limitaciones
 
-Las APIs son de práctica: guardan los datos en memoria y no usan una base de datos real. El ejercicio 01 tiene su versión entregada con el multiplicador fijo en 1, por eso su salida difiere de la versión mejorada en el ejemplo de suma.
+Las APIs son de práctica: guardan los datos en memoria y no usan una base de datos real. La primera versión del ejercicio 01 usa un multiplicador fijo en 1, por eso su salida difiere de la versión mejorada en el ejemplo de suma.
 
 ## Uso de IA
 
