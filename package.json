@@ -1,0 +1,23 @@
+{
+  "name": "pruebas-escalabilidad-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trabajos del workshop Pruebas y Escalabilidad en Backend (Mocha, Chai, SuperTest, Sinon)",
+  "scripts": {
+    "test:01": "mocha 01-tests-unitarios-mocha-chai/mejorado/solucion.js",
+    "test:02": "mocha 02-flujo-funcional/mejorado/test/flujo.test.js",
+    "test:02:entregado": "mocha 02-flujo-funcional/entregado/test/flujo.test.js",
+    "test:03": "mocha 03-api-mocks-stubs/mejorado/solucion.js",
+    "test": "mocha 01-tests-unitarios-mocha-chai/mejorado/solucion.js 02-flujo-funcional/mejorado/test/flujo.test.js 03-api-mocks-stubs/mejorado/solucion.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2",
+    "sinon": "^17.0.1",
+    "supertest": "^6.3.4"
+  }
+}
